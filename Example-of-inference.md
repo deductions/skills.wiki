@@ -1,8 +1,14 @@
+The pitch made
+--------------
+The Linked Open Data already available, and especially [dbPedia.org](http://dbPedia.org), contains enough data to make some generic inference in the domain of skills management.
+That's what we show here on an exemple of choosing the right person in a (semantic) database of CV's for some specific skill requirements.
+
 Example of competence management
 --------------------------------
 
 Take for example the Joomla CMS framework.
-Joomla represents a competence that a person may have.
+Joomla represents a (technical) competence that a person may have.
+But it would work much the same for human skills like autonomy, ability to fit in a team, etc.
 
 Joomla is represented by this dbPedia URI :
  [http://dbpedia.org/resource/Joomla](http://dbpedia.org/resource/Joomla)
@@ -23,7 +29,7 @@ which stand for these 2 sentences:
 
 Now we could say:
 
-If a person has a skill for a PHP CMS, and we look for Joomla, then this person is suitable.
+If a person has a skill for a PHP CMS, and we look for Joomla, then this person is compatible with the requirement.
 
 In fact, we can say such a thing in a formal way with a Controled Natural Language such as ATTEMPTO or Squall.
 
